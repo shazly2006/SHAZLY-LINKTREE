@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohamed Sayed El-Shazly | Links</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      margin: 0;
+      padding: 30px;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #fff;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    /* Profile picture animation */
+    .profile-pic {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 3px solid #fff;
+      margin-bottom: 20px;
+      opacity: 0;
+      transform: translateY(-50px);
+      animation: slideDown 1s forwards ease-out;
+    }
+
+    @keyframes slideDown {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    h1 {
+      margin: 10px 0;
+      font-size: 26px;
+      font-weight: bold;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    p {
+      margin: 5px 0 25px;
+      font-size: 15px;
+      color: #ddd;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+      line-height: 1.6;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .links a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff;
+      text-decoration: none;
+      padding: 15px;
+      margin: 12px auto;
+      width: 260px;
+      border-radius: 10px;
+      transition: 0.3s;
+      font-size: 16px;
+      font-weight: bold;
+      opacity: 0;
+      animation: fadeInLeft 1s forwards;
+    }
+
+    .links a:nth-child(even) {
+      animation-name: fadeInRight;
+    }
+
+    .links a:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: scale(1.05);
+    }
+
+    @keyframes fadeInLeft {
+      from {
+        opacity: 0;
+        transform: translateX(-100px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    @keyframes fadeInRight {
+      from {
+        opacity: 0;
+        transform: translateX(100px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    .phone, .email {
+      margin-bottom: 15px;
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      justify-content: center;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    .phone i { color: #1db954; }
+    .email i { color: #ff9800; }
+
+  </style>
+</head>
+<body>
+  <!-- Profile Image -->
+  <img src="https://scontent.fcai21-4.fna.fbcdn.net/v/t39.30808-6/550792672_818647513918173_3314535003479628369_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeFMgfXjeNOhGhdx7ZZueOMrEkTQf7jyz74SRNB_uPLPvoS-Z9nYl2ZulMGSRCLjXWXCaNszcISU2wviSN9xJ1-N&_nc_ohc=-6qvCnRGlkwQ7kNvwFfdp3n&_nc_oc=AdnU7JMG94kJE0wVVcAlIbz1F_KSv1X2ZhxI0pjRm7tt2u7t26g-iGW7usppEfu9i88&_nc_zt=23&_nc_ht=scontent.fcai21-4.fna&_nc_gid=Xc3ew4_FXXG2yaKDvK9mOQ&oh=00_AfYuJQCnYLSpWFjwtUsB2sBS2E-auAHKPX7eXTW11Ud6Tw&oe=68DCB621" 
+       alt="Profile Picture" class="profile-pic">
+
+  <!-- Phone -->
+  <div class="phone">
+    <i class="fas fa-phone"></i> +20 1126283312
+  </div>
+
+  <!-- Email -->
+  <div class="email">
+    <i class="fas fa-envelope"></i> mo.elshazly715@gmail.com
+  </div>
+
+  <!-- Name -->
+  <h1>Mohamed Sayed El-Shazly</h1>
+  <p>
+    Full stack student in the College of Computer Science and Information Technology.  
+    Interested in Data Science and AI. Passionate about learning, building projects, and problem-solving.  
+  </p>
+
+  <!-- Links -->
+  <div class="links">
+    <a href="https://www.linkedin.com/in/mohamed-el-shazly-1774122b5">
+      <i class="fab fa-linkedin"></i> LinkedIn
+    </a>
+    <a href="https://www.facebook.com/mohamed.el.shazly.325174">
+      <i class="fab fa-facebook"></i> Facebook
+    </a>
+    <a href="https://www.instagram.com/mohamed.s.el_shazly?igsh=dnU3NnhzdHBya3pl">
+      <i class="fab fa-instagram"></i> Instagram
+    </a>
+    <a href="https://wa.me/201126283312">
+      <i class="fab fa-whatsapp"></i> WhatsApp
+    </a>
+    <a href="https://www.tiktok.com/@algoshazly2006?_t=ZS-903U1ZECM5Q&_r=1">
+      <i class="fab fa-tiktok"></i> TikTok
+    </a>
+    <a href="https://github.com/shazly2006/desktop-tutorial">
+      <i class="fab fa-github"></i> GitHub
+    </a>
+    <a href="mailto:mo.elshazly715@gmail.com">
+      <i class="fas fa-envelope"></i> Email
+    </a>
+  </div>
+</body>
+</html>
